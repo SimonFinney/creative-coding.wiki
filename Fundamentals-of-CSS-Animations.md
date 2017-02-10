@@ -1,5 +1,8 @@
 ## Resources
 
+### CSS
+* [CSS Reference](http://www.w3schools.com/cssref/)
+
 ### Transforms
 * [CSS3 transform Property](http://www.w3schools.com/cssref/css3_pr_transform.asp)
 * [CSS Transform Generator](https://css3gen.com/css-transform/)
