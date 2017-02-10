@@ -11,7 +11,7 @@
 * [CSS3 transition Property](http://www.w3schools.com/cssref/css3_pr_transition.asp)
 * [CSS Transition Generator](https://css3gen.com/css-transition/#csstransition)
 
-### Animation and Keyframes
+### Animation and keyframes
 * [CSS3 @keyframes Rule](http://www.w3schools.com/cssref/css3_pr_animation-keyframes.asp)
 * [CSS3 animation Property](http://www.w3schools.com/cssref/css3_pr_animation.asp)
 * [CSS3 Keyframes Animation Generator](http://cssanimate.com/)
