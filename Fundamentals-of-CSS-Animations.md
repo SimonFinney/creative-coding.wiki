@@ -3,11 +3,11 @@
 ### CSS
 * [CSS Reference](http://www.w3schools.com/cssref/)
 
-### Transforms
+### Transform
 * [CSS3 transform Property](http://www.w3schools.com/cssref/css3_pr_transform.asp)
 * [CSS Transform Generator](https://css3gen.com/css-transform/)
 
-### Transitions
+### Transition
 * [CSS3 transition Property](http://www.w3schools.com/cssref/css3_pr_transition.asp)
 * [CSS Transition Generator](https://css3gen.com/css-transition/#csstransition)
 
@@ -16,7 +16,7 @@
 * [CSS3 animation Property](http://www.w3schools.com/cssref/css3_pr_animation.asp)
 * [CSS3 Keyframes Animation Generator](http://cssanimate.com/)
 
-## Examples
+## CodePen Examples
 * [Transition - CSS Transitions](http://codepen.io/devtips/pen/xOdodB)
 * [Transform - (All) CSS Transforms Playground!](http://codepen.io/vsync/pen/RayMgz)
 * [Keyframes - CSS3 Loaders](http://codepen.io/Siddharth11/pen/xbGrpG)
