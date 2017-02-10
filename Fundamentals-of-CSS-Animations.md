@@ -1,12 +1,12 @@
 ## Resources
 
-### Transitions
-* [CSS3 transition Property](http://www.w3schools.com/cssref/css3_pr_transition.asp)
-* [CSS Transition Generator](https://css3gen.com/css-transition/#csstransition)
-
 ### Transforms
 * [CSS3 transform Property](http://www.w3schools.com/cssref/css3_pr_transform.asp)
 * [CSS Transform Generator](https://css3gen.com/css-transform/)
+
+### Transitions
+* [CSS3 transition Property](http://www.w3schools.com/cssref/css3_pr_transition.asp)
+* [CSS Transition Generator](https://css3gen.com/css-transition/#csstransition)
 
 ### Animation and Keyframes
 * [CSS3 @keyframes Rule](http://www.w3schools.com/cssref/css3_pr_animation-keyframes.asp)
