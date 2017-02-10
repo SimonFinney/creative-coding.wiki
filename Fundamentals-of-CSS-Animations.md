@@ -8,7 +8,7 @@
 * [CSS3 transform Property](http://www.w3schools.com/cssref/css3_pr_transform.asp)
 * [CSS Transform Generator](https://css3gen.com/css-transform/)
 
-### Keyframes and Animation
+### Animation and Keyframes
 * [CSS3 @keyframes Rule](http://www.w3schools.com/cssref/css3_pr_animation-keyframes.asp)
 * [CSS3 animation Property](http://www.w3schools.com/cssref/css3_pr_animation.asp)
 * [CSS3 Keyframes Animation Generator](http://cssanimate.com/)
