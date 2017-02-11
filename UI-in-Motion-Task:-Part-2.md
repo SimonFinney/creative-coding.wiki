@@ -98,5 +98,5 @@ Let’s create a hover transition that indicates to the user that the sidebar wi
   transform: translateX(-290px);
 }
 ```
-Note: we use the ':not()' pseudo-selector to omit the hover effect when the sidebar is expanded, with the class .show {}.
+Note: we use the ':not()' pseudo-selector to omit the hover effect when the sidebar is expanded, by specifying the class .show {}.
 
