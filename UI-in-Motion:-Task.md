@@ -34,15 +34,15 @@ We’ve taken care of the javascript side of this - what we want you to do is cr
 Here’s a list of the toggle elements that will trigger show and hide on other elements.
 
 ** Toggle the sidebar **
-`
-    .sidebar—toggle {}
-    /** Toggles .show and .hide classes on: **/
-    .sidebar {}
-`
+```
+.sidebar—toggle {}
+/** Toggles .show and .hide classes on: **/
+.sidebar {}
+```
 
 ** Toggle reminders **
-`
-    .add-reminder {}
-    /** Toggles .show and .hide classes on: **/
-    .reminder {}
-`
+```
+.add-reminder {}
+/** Toggles .show and .hide classes on: **/
+.reminder {}
+```
