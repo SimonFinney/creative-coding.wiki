@@ -17,4 +17,4 @@ Here's an example of what you can do, to get you started:
 
 ```
 
-**That's a simple transition that loads in a new .reminder-item {}. Now, try using keyframes and animations to animate the .reminder-item {} elements using the .show and .hide classes. Feel free to add colours, styles, and whatever else takes your fancy. Go nuts!**
+**That's a simple transition that loads in a new .reminder-item {}. Now, try using keyframes and animations to animate the .reminder-item {} elements using the .show {} and .hide {} classes. Feel free to add colours, styles, and whatever else takes your fancy. Go nuts!**
