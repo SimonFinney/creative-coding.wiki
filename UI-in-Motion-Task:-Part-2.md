@@ -30,12 +30,12 @@ In order to achieve this - we’ll apply animations to the two classes:
 **Let's create a keyframe animation, so that when the sidebar hides, we’ll make it transform on the X axis, the negative value of the sidebar's width (300px):**
 
 ```css
-@-webkit-keyframes slide-in {
+@-webkit-keyframes slide-out {
   from {
-    transform: translateX(-300px);
+    transform: translateX(0px);
   }
   to {
-    transform: translateX(0px);
+    transform: translateX(-300px);
   }
 }
 
