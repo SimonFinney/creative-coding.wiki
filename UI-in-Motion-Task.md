@@ -5,8 +5,8 @@ We’ve coded up a simple prototype of a To-do list app that we’ll be creating
 codepen link /  download link
 
 # Here's what we'll cover
-1. [Attention](/UI-in-Motion-Task:-Part-1)
-2. [Cause and effect](/UI-in-Motion-Task:-Part-2)
-    - [Conveying cause and effect](/UI-in-Motion-Task:-Part-2#exercise-21-conveying-cause-and-effect)
-    - [Hinting at cause and effect](/UI-in-Motion-Task:-Part-2#exercise-22-hinting-at-cause-and-effect)
+1. [Attention](https://github.com/SimonFinney/creative-coding/wiki/UI-in-Motion-Task:-Part-1)
+2. [Cause and effect](https://github.com/SimonFinney/creative-coding/wiki/UI-in-Motion-Task:-Part-2)
+    - [Conveying cause and effect](https://github.com/SimonFinney/creative-coding/wiki/UI-in-Motion-Task:-Part-2#exercise-21-conveying-cause-and-effect)
+    - [Hinting at cause and effect](https://github.com/SimonFinney/creative-coding/wiki/UI-in-Motion-Task:-Part-2#exercise-22-hinting-at-cause-and-effect)
 
