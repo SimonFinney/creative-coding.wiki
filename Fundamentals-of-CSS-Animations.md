@@ -23,9 +23,9 @@
 * [Animation - Text animation](http://codepen.io/yoannhel/pen/sJpDj)
 
 ## Tasks
-1. [Transform](#)
-2. [Transition](http://codepen.io/simonfinney/pen/oBPREd?editors=1100#0)
-3. [Animation and keyframes](http://codepen.io/simonfinney/pen/YNYPjw?editors=1100)
+1. [Transform](http://ibm.biz/cc-transform)
+2. [Transition](http://ibm.biz/cc-transition)
+3. [Animation and keyframes](http://ibm.biz/cc-animation)
 
 ## References
 * [A Comprehensive Guide to CSS 3 Transitions](http://www.onextrapixel.com/2010/11/17/a-comprehensive-guide-to-css-3-transitions/)
