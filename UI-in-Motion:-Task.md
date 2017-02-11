@@ -1,4 +1,5 @@
 # Table of contents
+1. [Attention](#exercise-1-attention)
 
 Welcome to the second task, where we'll be applying what we've learned in task one to a real user interface!
 
