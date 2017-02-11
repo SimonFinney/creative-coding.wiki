@@ -13,16 +13,14 @@ div.hide {}
 
 We’ve taken care of the javascript side of this - what we want you to do is create different animations based on these two classes, ‘.show’ and ‘.hide’, on different elements on the page. 
 
-**Toggle the sidebar**
+**For example, clicking on the hamburger icon with the class .sidebar—toggle {} adds the class .show {} to the sidebar**
 ```css
-.sidebar—toggle {}
-/** Toggles .show and .hide classes on: **/
-.sidebar {}
+.sidebar.show {}
 ```
 
 ## Part 2.1 Conveying cause and effect
 
-We can use these classes to activate different CSS animations based on whether an element is shown. For example, if I want my sidebar menu to slide in from the left, I can use the .hide class along with the .sidebar.
+We can use these classes to activate different CSS animations based on whether an element is shown. For example, if I want my sidebar menu to slide in from the left, I can use the .show class along with the .sidebar.
 
 First, sketch out your animation trajectory.
 
