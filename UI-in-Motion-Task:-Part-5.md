@@ -1,4 +1,4 @@
-# Lab
+# Lab time
 
 Now it’s time to experiment with everything we’ve just learned about animating UI. Let's focus on adding and removing .reminder-item {} elements for this task.
 
