@@ -17,10 +17,7 @@
 * [CSS3 Keyframes Animation Generator](http://cssanimate.com/)
 
 ## CodePen Examples
-* [Transition - CSS Transitions](http://codepen.io/devtips/pen/xOdodB)
-* [Transform - (All) CSS Transforms Playground!](http://codepen.io/vsync/pen/RayMgz)
-* [Keyframes - CSS3 Loaders](http://codepen.io/Siddharth11/pen/xbGrpG)
-* [Animation - Text animation](http://codepen.io/yoannhel/pen/sJpDj)
+3. [Animation and keyframes - Examples](http://ibm.biz/cc-animation-example)
 
 ## Tasks
 1. [Transform](http://ibm.biz/cc-transform)
