@@ -58,6 +58,14 @@ So in our case, we need to set a value in .sidebar.hide {} as our final position
 }
 ```
 
+We also want to have the sidebar hidden as default, so let's apply a transform to the .sidebar {} selector:
+
+```css
+.sidebar{
+  transform: translateX(-300px);
+}
+```
+
 Now we can do the same animation for showing the sidebar, except in reverse (animating from translateX(-300px) to translateX(0px)):
 
 ```css
