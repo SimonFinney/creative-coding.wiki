@@ -39,7 +39,7 @@ There are several tricks and techniques that we can use to create a perfect 'X' 
 Finally, let's add a transition to the toggle to animate between these states:
 
 ```css
-.sidebar-toggle {
+.sidebar .sidebar-toggle span {
     transition: transform 1s;
 }
 ```
