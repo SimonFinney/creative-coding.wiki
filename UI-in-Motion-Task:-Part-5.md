@@ -8,7 +8,7 @@ Use the .show {} and .hide {} classes to trigger animations on the reminder item
 ```css
 .add-reminder {}
 /** Toggles .show and .hide classes on: **/
-.reminder {}
+.reminder-item {}
 ```
 
 Here's an example of what you can do, to get you started:
