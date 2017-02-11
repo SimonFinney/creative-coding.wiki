@@ -1,5 +1,7 @@
 
-# Step 1: Attention
+# Drawing attention
+
+In this task, we'll use an animation on the page to draw the user’s attention.
 
 To start out, let’s create a :hover transition for when we hover over the ‘.add-reminder’ button (the big plus symbol).
 
