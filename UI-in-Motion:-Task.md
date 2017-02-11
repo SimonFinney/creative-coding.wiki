@@ -66,8 +66,6 @@ button.add-reminder {
 
 # Exercise 2: Cause and effect
 
-## Exercise 2.1 Conveying cause and effect
-
 As we learned earlier can use animation to illustrate cause and effect, so we’re going to focus on conveying cause and effect in this exercise.
 
 Many of the elements on this Todo prototype will be given the classes ‘.show’ or ‘.hide’, by clicking on different elements.
@@ -87,6 +85,8 @@ Here’s a list of the toggle elements that will trigger show and hide on other 
 /** Toggles .show and .hide classes on: **/
 .sidebar {}
 ```
+
+## Exercise 2.1 Conveying cause and effect
 
 We can use these classes to activate different CSS animations based on whether an element is shown. For example, if I want my sidebar menu to slide in from the left, I can use the .hide class along with the .sidebar.
 
