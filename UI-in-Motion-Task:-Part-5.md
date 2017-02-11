@@ -1,3 +1,5 @@
+# Go nuts
+
 Now it’s time to experiment with everything we’ve just learned about animating UI. Let's focus on adding and removing .reminder-item {} elements for this task.
 
 Use the .show {} and .hide {} classes to trigger animations on the reminder items as they enter and leave the page. 
