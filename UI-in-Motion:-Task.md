@@ -15,10 +15,51 @@ Before I code my animation, I think about the element I will be altering and ske
 
 Image
 
+** Let's try adding this grow effect to our button, using a transform **/
+
+```css
+button.add-reminder:hover {
+  transform: scale(1.1);
+}
+```
+
+Looks great! But you may notice that the transform doesn't occur when the mouse leaves the button.
+
+**To fix this, we apply a transition to the parent element **/
+
+```css
+button.add-reminder {
+  transition: transform 1s;
+}
+```
+
 While we’re at it, let’s draw the user’s attention to the plus button as the primary action when they first visit the page.
 
 We can use an animation to load in the button and draw the user’s attention.
 
+**First I create my keyframes**
+
+```css
+@-webkit-keyframes bounce-in {
+  from {
+    transform: scale(0);
+  }
+  30% {
+    transform: scale(0);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+```
+
+***Then I apply it to my button element***
+
+```css
+button.add-reminder {
+  animation: bounce-in 1s;
+}
+```
 
 # Exercise 2: Cause and effect
 
