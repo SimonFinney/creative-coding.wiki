@@ -1,5 +1,6 @@
-
 # Cause and effect
+
+> Cause and effect can illustrate to the user the potential effects of their actions.
 
 As we learned earlier can use animation to illustrate cause and effect, so we’re going to focus on conveying cause and effect in this exercise.
 
