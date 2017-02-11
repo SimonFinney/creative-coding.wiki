@@ -11,7 +11,7 @@ Use the .show {} and .hide {} classes to trigger animations on the reminder item
 .reminder-item {}
 ```
 
-Here's an example of what you can do, to get you started:
+Here's a basic example of what you can do, to get you started:
 
 ```css
 /** Article animations **/
