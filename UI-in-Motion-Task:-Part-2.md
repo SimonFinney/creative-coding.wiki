@@ -21,7 +21,7 @@ Here’s a list of the toggle elements that will trigger show and hide on other 
 .sidebar {}
 ```
 
-## Step 2.1 Conveying cause and effect
+## Part 2.1 Conveying cause and effect
 
 We can use these classes to activate different CSS animations based on whether an element is shown. For example, if I want my sidebar menu to slide in from the left, I can use the .hide class along with the .sidebar.
 
@@ -83,7 +83,7 @@ Now we can do the same animation for showing the sidebar, except in reverse (ani
 
 (Notice that we included the final value for translateX() as a property in the .sidebar.show {} selector.)
 
-## Step 2.2 Hinting at cause and effect
+## Part 2.2 Hinting at cause and effect
 
 We’ve now shown and hidden the sidebar with some nice keyframe animations, great!
 
