@@ -1,8 +1,8 @@
 # Table of contents
 1. [Attention](#exercise-1-attention)
 2. [Cause and effect](#exercise-2-attention)
-    - [2.1 Conveying cause and effect](#exercise-21-conveying-cause-and-effect)
-    - [2.2 Hinting at cause and effect](#exercise-22-hinting-at-cause-and-effect)
+    - 2.1 [Conveying cause and effect](#exercise-21-conveying-cause-and-effect)
+    - 2.2 [Hinting at cause and effect](#exercise-22-hinting-at-cause-and-effect)
 
 Welcome to the second task, where we'll be applying what we've learned in task one to a real user interface!
 
