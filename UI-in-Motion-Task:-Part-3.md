@@ -1,6 +1,6 @@
 # Guide the user
 
-So we now have a fully functional slide out menu, using CSS animations.
+We now have a fully functional slide out menu, using CSS animations.
 
 While we’re still working on the sidebar, let’s focus on the hamburger icon.
 
