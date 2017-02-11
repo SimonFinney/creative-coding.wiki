@@ -13,8 +13,6 @@ div.hide {}
 
 We’ve taken care of the javascript side of this - what we want you to do is create different animations based on these two classes, ‘.show’ and ‘.hide’, on different elements on the page. 
 
-Here’s a list of the toggle elements that will trigger show and hide on other elements.
-
 **Toggle the sidebar**
 ```css
 .sidebar—toggle {}
