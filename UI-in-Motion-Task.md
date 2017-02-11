@@ -10,9 +10,3 @@ codepen link /  download link
     - [Conveying cause and effect](#exercise-21-conveying-cause-and-effect)
     - [Hinting at cause and effect](#exercise-22-hinting-at-cause-and-effect)
 
-**Toggle reminders**
-```css
-.add-reminder {}
-/** Toggles .show and .hide classes on: **/
-.reminder {}
-```
