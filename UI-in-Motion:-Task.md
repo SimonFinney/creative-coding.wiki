@@ -11,7 +11,7 @@ codepen link /  download link
     - [Hinting at cause and effect](#exercise-22-hinting-at-cause-and-effect)
 
 
-# Exercise 1: Attention
+# Step 1: Attention
 
 To start out, let’s create a :hover transition for when we hover over the ‘.add-reminder’ button (the big plus symbol).
 
@@ -67,7 +67,7 @@ button.add-reminder {
 }
 ```
 
-# Exercise 2: Cause and effect
+# Step 2: Cause and effect
 
 As we learned earlier can use animation to illustrate cause and effect, so we’re going to focus on conveying cause and effect in this exercise.
 
@@ -89,7 +89,7 @@ Here’s a list of the toggle elements that will trigger show and hide on other 
 .sidebar {}
 ```
 
-## Exercise 2.1 Conveying cause and effect
+## Step 2.1 Conveying cause and effect
 
 We can use these classes to activate different CSS animations based on whether an element is shown. For example, if I want my sidebar menu to slide in from the left, I can use the .hide class along with the .sidebar.
 
@@ -151,7 +151,7 @@ Now we can do the same animation for showing the sidebar, except in reverse (ani
 
 (Notice that we included the final value for translateX() as a property in the .sidebar.show {} selector.)
 
-## Exercise 2.2 Hinting at cause and effect
+## Step 2.2 Hinting at cause and effect
 
 We’ve now shown and hidden the sidebar with some nice keyframe animations, great!
 
