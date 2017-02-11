@@ -15,7 +15,7 @@ Before I code my animation, I think about the element I will be altering and ske
 
 Image
 
-** Let's try adding this grow effect to our button, using a transform **/
+**Let's try adding this grow effect to our button, using a transform**
 
 ```css
 button.add-reminder:hover {
@@ -25,7 +25,7 @@ button.add-reminder:hover {
 
 Looks great! But you may notice that the transform doesn't occur when the mouse leaves the button.
 
-**To fix this, we apply a transition to the parent element **/
+**To fix this, we apply a transition to the parent element**
 
 ```css
 button.add-reminder {
@@ -53,7 +53,7 @@ We can use an animation to load in the button and draw the user’s attention.
 }
 ```
 
-***Then I apply it to my button element***
+**Then I apply it to my button element**
 
 ```css
 button.add-reminder {
