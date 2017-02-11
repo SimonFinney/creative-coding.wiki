@@ -9,7 +9,7 @@ In this task, we'll use an animation on the page to draw the user’s attention.
 
 To start out, let’s create a :hover transition for when we hover over the ‘.add-reminder’ button (the big plus symbol).
 
-We're going to start by showing you an effect that we'll create on the ‘.add-reminder’ button. We want the button to get big when the user hovers over it. 
+For this example, we want the button to get big when the user hovers over it. 
 
 Before we code our animation, we should think about the element we will be altering and sketch it out.
 
