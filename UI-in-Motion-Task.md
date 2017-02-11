@@ -7,6 +7,6 @@ codepen link /  download link
 # Here's what we'll cover
 1. [Attention](https://github.com/SimonFinney/creative-coding/wiki/UI-in-Motion-Task:-Part-1)
 2. [Cause and effect](https://github.com/SimonFinney/creative-coding/wiki/UI-in-Motion-Task:-Part-2)
-    - [Conveying cause and effect](https://github.com/SimonFinney/creative-coding/wiki/UI-in-Motion-Task:-Part-2#exercise-21-conveying-cause-and-effect)
-    - [Hinting at cause and effect](https://github.com/SimonFinney/creative-coding/wiki/UI-in-Motion-Task:-Part-2#exercise-22-hinting-at-cause-and-effect)
+    - [Conveying cause and effect](https://github.com/SimonFinney/creative-coding/wiki/UI-in-Motion-Task:-Part-2#part-21-conveying-cause-and-effect)
+    - [Hinting at cause and effect](https://github.com/SimonFinney/creative-coding/wiki/UI-in-Motion-Task:-Part-2#part-22-hinting-at-cause-and-effect)
 
