@@ -26,8 +26,10 @@ As we learned earlier can use animation to illustrate to the user the effects of
 
 Many of the elements on this Todo prototype will be given the classes ‘.show’ or ‘.hide’, by clicking on different elements.
 
-`div.show {}
-div.hide {}`
+```css
+div.show {}
+div.hide {}
+```
 
 We’ve taken care of the javascript side of this - what we want you to do is create different animations based on these two classes, ‘.show’ and ‘.hide’, on different elements on the page. 
 
