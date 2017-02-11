@@ -4,6 +4,13 @@ Now it’s time to experiment with everything we’ve just learned about animati
 
 Use the .show {} and .hide {} classes to trigger animations on the reminder items as they enter and leave the page. 
 
+**Toggle reminders**
+```css
+.add-reminder {}
+/** Toggles .show and .hide classes on: **/
+.reminder {}
+```
+
 Here's an example of what you can do, to get you started:
 
 ```css
