@@ -35,14 +35,14 @@ Here’s a list of the toggle elements that will trigger show and hide on other 
 
 ** Toggle the sidebar **
 `
-.sidebar—toggle {}
-/** Toggles .show and .hide classes on: **/
-.sidebar {}
+    .sidebar—toggle {}
+    /** Toggles .show and .hide classes on: **/
+    .sidebar {}
 `
 
 ** Toggle reminders **
 `
-.add-reminder {}
-/** Toggles .show and .hide classes on: **/
-.reminder {}
+    .add-reminder {}
+    /** Toggles .show and .hide classes on: **/
+    .reminder {}
 `
