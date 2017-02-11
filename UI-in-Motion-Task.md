@@ -1,11 +1,11 @@
-Welcome to the second task, where we'll be applying what we've learned in task one to a real user interface!
+Welcome to the second task, where we'll be applying what we've learned in task one to a real user interface! Here's a quick summary of what we covered earlier:
 
 * Animations & Keyframes
 * Transitions
 * Transforms
 * :hover and :focus animations
 
-You've also seen some examples of animation in user interfaces and when and where to use them, let’s try applying some movement to animations ourselves.
+You've also seen some examples of animation in user interfaces and when and where to use them, let’s try applying some movement to animations ourselves. To recap, here are some reasons why we use animations in user interfaces:
 
 * Attention
 * Cause and effect
