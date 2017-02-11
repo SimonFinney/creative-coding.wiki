@@ -1,5 +1,7 @@
 # Guide the user
 
+> Animation can be used to set up and direct users to the next available action.
+
 We now have a fully functional slide out menu, using CSS animations.
 
 While we’re still working on the sidebar, let’s focus on the hamburger icon.
