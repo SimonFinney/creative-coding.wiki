@@ -10,9 +10,9 @@ codepen link /  download link
 
 # Exercise 1: Attention
 
-To start out, let’s create a :hover transition for when we hover over the ‘add’ button (the big plus symbol).
+To start out, let’s create a :hover transition for when we hover over the ‘.add-reminder’ button (the big plus symbol).
 
-I’m going to start by showing you an effect I’m going to create on the plus button. I want the button to get big when the user hovers over it. 
+I’m going to start by showing you an effect I’m going to create on the ‘.add-reminder’ button. I want the button to get big when the user hovers over it. 
 
 Before I code my animation, I think about the element I will be altering and sketch it out.
 
@@ -36,7 +36,7 @@ button.add-reminder {
 }
 ```
 
-While we’re at it, let’s draw the user’s attention to the plus button as the primary action when they first visit the page.
+While we’re at it, let’s draw the user’s attention to the ‘.add-reminder’ button as the primary action when they first visit the page.
 
 We can use an animation to load in the button and draw the user’s attention.
 
@@ -66,7 +66,9 @@ button.add-reminder {
 
 # Exercise 2: Cause and effect
 
-As we learned earlier can use animation to illustrate to the user the effects of their actions, so we’re going to convey cause and effect to the user in this task.
+## Exercise 2.1 Conveying cause and effect
+
+As we learned earlier can use animation to illustrate cause and effect, so we’re going to focus on conveying cause and effect in this exercise.
 
 Many of the elements on this Todo prototype will be given the classes ‘.show’ or ‘.hide’, by clicking on different elements.
 
@@ -125,9 +127,43 @@ So in our case, we need to set a value in .sidebar.hide {} as our final position
 }
 ```
 
+Now we can do the same animation for showing the sidebar, except in reverse (animating from translateX(-300px) to translateX(0px)):
+
+```css
+
+@-webkit-keyframes slide-in {
+  from {
+    transform: translateX(-300px);
+  }
+  to {
+    transform: translateX(0px);
+  }
+}
+
+.sidebar.show {
+  animation: slide-in 1s;
+  transform: translateX(0px);
+}
+```
+
+(Notice that we included the final value for translateX() as a property in the .sidebar.show {} selector.)
+
+## Exercise 2.2 Hinting at cause and effect
+
+We’ve now shown and hidden the sidebar with some nice keyframe animations, great!
+
+Cause and affect in animation can also be used to hint to the users the potential results of their actions.
+
+Let’s create a hover transition that indicates to the user that the sidebar will be made visible when they click on the button. 
 
 
-
+```css
+/** Sidebar hover hint  **/
+.sidebar:not(.show):hover {
+  transform: translateX(-290px);
+}
+```
+Note: we use the ':not()' pseudo-selector to omit the hover effect when the sidebar is expanded, with the class .show {}.
 
 
 **Toggle reminders**
