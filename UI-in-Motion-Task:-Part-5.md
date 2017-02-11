@@ -2,39 +2,19 @@ Now it’s time to experiment with everything we’ve just learned about animati
 
 Use the .show {} and .hide {} classes to trigger animations on the todo items as they enter and leave the page. 
 
-Here are some examples of what you can do:
+Here's an example of what you can do, to get you started:
 
 ```css
 /** Article animations **/
-article {
+.reminder-item {
   transition: transform 1s;
   transform: scale(0);
 }
 
-article.show {
+.reminder-item.show {
   transform: scale(1);
 }
 
-article.hide {
-  animation: slide-away 1s;
-  opacity: 0;
-}
-
-
-@-webkit-keyframes slide-away {
-  from {
-    transform: translateY(0);
-    opacity: 1;
-    display: block;
-  }
-  to {
-    transform: translateY(-300px);
-    opacity: 0;
-    display: none;
-  }
-}
-
-
 ```
 
-**Go nuts!**
+**That's a simple transition that loads in a new .reminder-item {}. Now, try using keyframes and animations to animate the reminders using the .show and .hide classes. Feel free to add colours, styles, and whatever else takes your fancy. Go nuts!**
