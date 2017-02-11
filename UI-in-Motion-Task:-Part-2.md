@@ -46,8 +46,8 @@ In order to achieve this - we’ll apply animations to the two classes:
 
 You may notice that once the transition completes, the sidebar jumps back to its original placement. 
 
-### Remember
-*The animations help us to animate between these values, but ultimately they do not set them. We need to think about a start and end position for the sidebar, and explicitly define them in our .sidebar {} classes, as well as in our keyframes.*
+### Remember:
+*Animations help us to animate between these values, but ultimately they do not set them. We need to think about a start and end position for the sidebar, and explicitly define them in our .sidebar {} classes, as well as in our keyframes.*
 
 So in our case, we need to set a value in .sidebar.hide {} as our final position of the sidebar, after the hide animation has completed.
 
