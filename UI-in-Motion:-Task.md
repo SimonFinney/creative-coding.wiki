@@ -83,6 +83,48 @@ Here’s a list of the toggle elements that will trigger show and hide on other 
 .sidebar {}
 ```
 
+We can use these classes to activate different CSS animations based on whether an element is shown. For example, if I want my sidebar menu to slide in from the left, I can use the .hide class along with the .sidebar.
+
+First, sketch out your animation trajectory.
+
+In order to achieve this - I’ll apply animations to the two classes:
+‘.sidebar.show’ and ‘.sidebar.hide’ 
+
+***Let's create a keyframe animation, so that when the sidebar hides, I’ll make it transform on the X axis, the negative value of its entire width (300px):***
+
+```css
+@-webkit-keyframes slide-in {
+  from {
+    transform: translateX(-300px);
+  }
+  to {
+    transform: translateX(0px);
+  }
+}
+
+.sidebar.hide {
+  animation: slide-out 1s;
+}
+```
+
+You may notice that once the transition completes, the sidebar jumps back to its original placement. 
+
+***We need to think about a start and end position for the sidebar, and explicitly define them in our .sidebar class.***
+
+The animations help us to animate between these values, but ultimately they do not set them.
+
+```css
+.sidebar.hide {
+  animation: slide-out 1s;
+  transform: translateX(-300px);
+}
+```
+
+
+
+
+
+
 **Toggle reminders**
 ```css
 .add-reminder {}
