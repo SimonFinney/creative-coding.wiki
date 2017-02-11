@@ -4,13 +4,9 @@ We now have a fully functional slide out menu, using CSS animations.
 
 While we’re still working on the sidebar, let’s focus on the hamburger icon.
 
-Animations can be used to direct users to the next available action. How can we inform the use of the next action once the sidebar has been toggled?
+Animations can be used to direct users to the next available action. How can we inform the use of the next action once the sidebar has been toggled? A popular pattern in animation is to ‘morph’ from one shape to another, to direct the users attention to change on the page and the next available action.
 
-A popular pattern in animation is to ‘morph’ from one shape to another, to direct the users attention to change on the page and the next available action.
-
-To achieve this, let’s use transforms to modify the hamburger shape.
-
-Before we jump into code, let’s think about the trajectory of our shapes
+To achieve this, let’s use transforms to modify the hamburger shape. Before we jump into code, let’s think about the trajectory of our shapes
 
 image
 
