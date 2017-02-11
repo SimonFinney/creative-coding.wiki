@@ -1,3 +1,5 @@
+# Table of contents
+
 Welcome to the second task, where we'll be applying what we've learned in task one to a real user interface!
 
 We’ve coded up a simple prototype of a To-do list app that we’ll be creating some animations on.
@@ -90,7 +92,7 @@ First, sketch out your animation trajectory.
 In order to achieve this - I’ll apply animations to the two classes:
 ‘.sidebar.show’ and ‘.sidebar.hide’ 
 
-***Let's create a keyframe animation, so that when the sidebar hides, I’ll make it transform on the X axis, the negative value of its entire width (300px):***
+**Let's create a keyframe animation, so that when the sidebar hides, I’ll make it transform on the X axis, the negative value of the sidebar's width (300px):**
 
 ```css
 @-webkit-keyframes slide-in {
@@ -109,9 +111,11 @@ In order to achieve this - I’ll apply animations to the two classes:
 
 You may notice that once the transition completes, the sidebar jumps back to its original placement. 
 
-***We need to think about a start and end position for the sidebar, and explicitly define them in our .sidebar class.***
+*We need to think about a start and end position for the sidebar, and explicitly define them in our .sidebar {} class.*
 
-The animations help us to animate between these values, but ultimately they do not set them.
+The animations help us to animate between these values, but ultimately they do not set them. 
+
+So in our case, we need to set a value in .sidebar.hide {} as our final position of the sidebar, after the hide animation has completed.
 
 ```css
 .sidebar.hide {
