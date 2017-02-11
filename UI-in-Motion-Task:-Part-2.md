@@ -1,5 +1,5 @@
 
-# Part 2: Cause and effect
+# Cause and effect
 
 As we learned earlier can use animation to illustrate cause and effect, so we’re going to focus on conveying cause and effect in this exercise.
 
