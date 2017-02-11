@@ -1,5 +1,17 @@
 Welcome to the second task, where we'll be applying what we've learned in task one to a real user interface!
 
+* Animations & Keyframes
+* Transitions
+* Transforms
+* :hover and :focus animations
+
+You've also seen some examples of animation in user interfaces and when and where to use them, let’s try applying some movement to animations ourselves.
+
+* Attention
+* Cause and effect
+* Guiding the user
+* Feedback
+
 We’ve coded up a simple prototype of a To-do list app that we’ll be creating some animations on.
 
 codepen link /  download link
