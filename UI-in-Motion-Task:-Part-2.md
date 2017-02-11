@@ -27,10 +27,10 @@ We can use these classes to activate different CSS animations based on whether a
 
 First, sketch out your animation trajectory.
 
-In order to achieve this - I’ll apply animations to the two classes:
+In order to achieve this - we’ll apply animations to the two classes:
 ‘.sidebar.show’ and ‘.sidebar.hide’ 
 
-**Let's create a keyframe animation, so that when the sidebar hides, I’ll make it transform on the X axis, the negative value of the sidebar's width (300px):**
+**Let's create a keyframe animation, so that when the sidebar hides, we’ll make it transform on the X axis, the negative value of the sidebar's width (300px):**
 
 ```css
 @-webkit-keyframes slide-in {
