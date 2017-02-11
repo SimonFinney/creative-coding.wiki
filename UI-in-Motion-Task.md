@@ -12,7 +12,7 @@ You've also seen some examples of animation in user interfaces and when and wher
 * Guiding the user
 * Feedback
 
-We’ve coded up a simple prototype of a To-do list app that we’ll be applying some of these animations concepts to.
+We’ve coded up a simple prototype of a Reminders app, that we’ll be applying some of these animations concepts to.
 
 codepen link /  download link
 
