@@ -13,8 +13,8 @@ The `translate()` method moves an element from its current position (according t
 
 For example, to translate an element from its current position forwards along the X-axis 24 pixels:
 
-```css
-element {
+```scss
+.element {
   transform: translateX(24px);
 }
 ```
@@ -24,8 +24,8 @@ The `scale()` method increases or decreases the size of an element (according to
 
 For example, to scale an element to half of it's original size:
 
-```css
-element {
+```scss
+.element {
   transform: scale(.5);
 }
 ```
@@ -35,8 +35,8 @@ The `rotate()` method rotates an element clockwise or counter-clockwise accordin
 
 For example, to rotate an element 90 degrees clockwise:
 
-```css
-element {
+```scss
+.element {
   transform: rotate(90deg);
 }
 ```
@@ -46,8 +46,8 @@ The `skew()` method skews an element along the X and Y-axis by the given angles.
 
 For example, to skew an element 23 degrees along the X-axis:
 
-```css
-element {
+```scss
+.element {
   transform: skew(23deg, 0);
 }
 ```
@@ -70,14 +70,24 @@ element {
 
 ## Transition
 CSS3 transitions allows you to change property values smoothly (from one value to another), over a given duration.
-To create a transition effect, you must specify two things:
+To create a transition effect, you must specify at least two things:
 
 * the CSS property you want to add an effect to
 * the duration of the effect
 
-For example:
+For example, to apply a 1 second ease transition to the opacity of an element that's being hovered over:
 
-```css
+```scss
+.element {
+  opacity: 1;
+  transition-duration: 1s;
+  transition-property: opacity;
+  transition-timing-function: ease;
+}
+
+.element:hover {
+  opacity: .75;
+}
 ```
 
 ### Task
