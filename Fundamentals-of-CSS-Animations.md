@@ -11,14 +11,43 @@ You will learn about the following transformation methods:
 ### The `translate()` method
 The `translate()` method moves an element from its current position (according to the parameters given for the X-axis and the Y-axis).
 
+For example, to translate an element from its current position forwards along the X-axis 24 pixels:
+
+```css
+element {
+  transform: translateX(24px);
+}
+```
+
 ### The `scale()` method
 The `scale()` method increases or decreases the size of an element (according to the parameters given for the width and height).
+
+For example, to scale an element to half of it's original size:
+
+```css
+element {
+  transform: scale(.5);
+}
+```
 
 ### The `rotate()` method
 The `rotate()` method rotates an element clockwise or counter-clockwise according to a given degree.
 
+For example, to rotate an element 90 degrees clockwise:
+
+```css
+element {
+  transform: rotate(90deg);
+}
+```
+
 ### The `skew()` method
 The `skew()` method skews an element along the X and Y-axis by the given angles.
+
+For example:
+
+```css
+```
 
 ### Task
 * [Transform | Creative coding - CodePen](http://ibm.biz/cc-transform)
@@ -43,6 +72,11 @@ To create a transition effect, you must specify two things:
 * the CSS property you want to add an effect to
 * the duration of the effect
 
+For example:
+
+```css
+```
+
 ### Task
 * [Transition | Creative coding - CodePen](http://ibm.biz/cc-transition)
 
@@ -62,6 +96,16 @@ To create a transition effect, you must specify two things:
 * [CSS Transition Generator](https://css3gen.com/css-transition/#csstransition)
 
 ## Animation and keyframes
+CSS3 animations allows animation of most HTML elements without using JavaScript or Flash!
+
+An animation lets an element gradually change from one style to another - You can change as many CSS properties you want, as many times you want.
+
+To use CSS3 animation, you must first specify some keyframes for the animation - Keyframes hold what styles the element will have at certain times.
+
+For example:
+
+```css
+```
 
 ### Task
 * [Animation and keyframes | Creative coding - CodePen](http://ibm.biz/cc-animation)
