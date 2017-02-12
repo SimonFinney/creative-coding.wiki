@@ -164,7 +164,7 @@ For example, to apply the `bounce` animation to an element for 1 second continuo
 * [Animation and keyframes | Creative coding - CodePen](http://ibm.biz/cc-animation)
 
 1. Fork your own version of the CodePen
-2. Using @keyframes template rule, see if you can create keyframes and apply animations for the following:
+2. Using the `@keyframes template` rule, see if you can create keyframes and apply animations for the following:
   1. A bounce animation
   2. A shake animation
   3. A swing animation
