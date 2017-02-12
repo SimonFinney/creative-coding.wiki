@@ -46,6 +46,15 @@ To create a transition effect, you must specify two things:
 ### Task
 * [Transition | Creative coding - CodePen](http://ibm.biz/cc-transition)
 
+1. Fork your own version of the CodePen
+2. When **hovering** over each button, try applying different transitions
+3. See if you can apply transitions to the following transformation methods:
+  1. The `translate()` method
+  2. The `scale()` method
+  3. The `rotate()` method
+  4. The `skew()` method
+4. Experiment with transitioning other CSS properties too - [CSS Reference](http://www.w3schools.com/cssref/)
+
 ### Resources
 * [CSS3 Transitions](http://www.w3schools.com/css/css3_transitions.asp)
 * [CSS3 transition Property](http://www.w3schools.com/cssref/css3_pr_transition.asp)
