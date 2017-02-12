@@ -1,3 +1,9 @@
+In this section, we’ll go over some of the key ingredients for building out animations for the web. Animations can be applied to most CSS properties - we’re going to nail down the basics of these 3 areas:
+
+* `transform` property
+* `transition` property
+* `animation` property and `@keyframes` rule
+
 ## Transform
 CSS3 transforms allow you to translate, rotate, scale, and skew elements. A transformation is an effect that lets an element change shape, size and position - CSS3 supports 2D and 3D transformations.
 
