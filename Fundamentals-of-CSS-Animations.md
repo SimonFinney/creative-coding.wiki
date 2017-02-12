@@ -67,9 +67,10 @@ To create a transition effect, you must specify two things:
 * [Animation and keyframes | Creative coding - CodePen](http://ibm.biz/cc-animation)
 
 ### Resources
-* [Animation and keyframes - Examples | Creative coding - CodePen](http://ibm.biz/cc-animation-example)
+* [CSS3 Animations](http://www.w3schools.com/css/css3_animations.asp)
 * [CSS3 @keyframes Rule](http://www.w3schools.com/cssref/css3_pr_animation-keyframes.asp)
 * [CSS3 animation Property](http://www.w3schools.com/cssref/css3_pr_animation.asp)
+* [Animation and keyframes - Examples | Creative coding - CodePen](http://ibm.biz/cc-animation-example)
 * [CSS3 Keyframes Animation Generator](http://cssanimate.com/)
 
 ## References
