@@ -8,11 +8,12 @@ CSS3 transforms allow you to translate, rotate, scale, and skew elements. A tran
 
 You will learn about the following transformation methods:
 
-* translate()
-* scale()
-* rotate()
-* skew()
+* `translate()`
+* `scale()`
+* `rotate()`
+* `skew()`
 
+#### Resources
 * [CSS3 transform Property](http://www.w3schools.com/cssref/css3_pr_transform.asp)
 * [CSS Transform Generator](https://css3gen.com/css-transform/)
 
@@ -23,7 +24,7 @@ To create a transition effect, you must specify two things:
 * the CSS property you want to add an effect to
 * the duration of the effect
 
-### Resources
+#### Resources
 * [CSS3 transition Property](http://www.w3schools.com/cssref/css3_pr_transition.asp)
 * [CSS Transition Generator](https://css3gen.com/css-transition/#csstransition)
 
