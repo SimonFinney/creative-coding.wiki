@@ -112,6 +112,7 @@ For example, to apply a 1 second ease transition to the opacity of an element th
 * [CSS3 Transitions](http://www.w3schools.com/css/css3_transitions.asp)
 * [CSS3 transition Property](http://www.w3schools.com/cssref/css3_pr_transition.asp)
 * [CSS Reference](http://www.w3schools.com/cssref/)
+* [Easing Functions Cheat Sheet](http://easings.net/)
 * [CSS Transition Generator](https://css3gen.com/css-transition/#csstransition)
 
 ## Animation and keyframes
