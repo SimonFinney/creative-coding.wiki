@@ -50,11 +50,11 @@ For example, to rotate an element 90 degrees clockwise:
 ### The `skew()` method
 The `skew()` method skews an element along the X and Y-axis by the given angles.
 
-For example, to skew an element 23 degrees along the X-axis:
+For example, to skew an element 22.5 degrees along the X-axis:
 
 ```scss
 .element {
-  transform: skew(23deg, 0);
+  transform: skew(22.5deg, 0);
 }
 ```
 
