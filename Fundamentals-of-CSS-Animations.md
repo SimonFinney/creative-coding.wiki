@@ -13,6 +13,16 @@ You will learn about the following transformation methods:
 * `rotate()`
 * `skew()`
 
+#### The `translate()` method
+The `translate()` method moves an element from its current position (according to the parameters given for the X-axis and the Y-axis).
+
+#### The `scale()` method
+The `scale()` method increases or decreases the size of an element (according to the parameters given for the width and height).
+
+#### The `rotate()` method
+The `rotate()` method rotates an element clockwise or counter-clockwise according to a given degree.
+
+
 #### Resources
 * [CSS3 transform Property](http://www.w3schools.com/cssref/css3_pr_transform.asp)
 * [CSS Transform Generator](https://css3gen.com/css-transform/)
