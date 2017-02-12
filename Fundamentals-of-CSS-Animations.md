@@ -44,9 +44,12 @@ element {
 ### The `skew()` method
 The `skew()` method skews an element along the X and Y-axis by the given angles.
 
-For example:
+For example, to skew an element 23 degrees along the X-axis:
 
 ```css
+element {
+  transform: skew(23deg, 0);
+}
 ```
 
 ### Task
