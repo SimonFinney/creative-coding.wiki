@@ -22,8 +22,11 @@ The `scale()` method increases or decreases the size of an element (according to
 #### The `rotate()` method
 The `rotate()` method rotates an element clockwise or counter-clockwise according to a given degree.
 
+#### The `skew()` method
+The `skew()` method skews an element along the X and Y-axis by the given angles.
 
 #### Resources
+* [CSS3 2D Transforms](http://www.w3schools.com/css/css3_2dtransforms.asp)
 * [CSS3 transform Property](http://www.w3schools.com/cssref/css3_pr_transform.asp)
 * [CSS Transform Generator](https://css3gen.com/css-transform/)
 
@@ -35,6 +38,7 @@ To create a transition effect, you must specify two things:
 * the duration of the effect
 
 #### Resources
+* [CSS3 Transitions](http://www.w3schools.com/css/css3_transitions.asp)
 * [CSS3 transition Property](http://www.w3schools.com/cssref/css3_pr_transition.asp)
 * [CSS Transition Generator](https://css3gen.com/css-transition/#csstransition)
 
