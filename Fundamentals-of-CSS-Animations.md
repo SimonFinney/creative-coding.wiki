@@ -81,6 +81,8 @@ To create a transition effect, you must specify at least two things:
 * the CSS property you want to add an effect to
 * the duration of the effect
 
+**Note:** If the `transition-duration` property is not specified, the transition will have no effect, because the default value is 0.
+
 For example, to apply a 1 second ease transition to the opacity of an element that's being hovered over:
 
 ```scss
@@ -144,7 +146,19 @@ For example, to define a keyframes rule for an animation named `bounce` that sca
 }
 ```
 
-#### Animation
+### Animation
+
+Note: If the `animation-duration` property is not specified, the animation will have no effect, because the default value is 0.
+
+For example, to apply the `bounce` animation to an element for 1 second continuously:
+
+```scss
+.element {
+  animation-duration: 1s;
+  animation-iteration-count: infinite;
+  animation-name: bounce;
+}
+```
 
 ### Task
 * [Animation and keyframes | Creative coding - CodePen](http://ibm.biz/cc-animation)
