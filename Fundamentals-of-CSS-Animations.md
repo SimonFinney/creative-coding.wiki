@@ -4,10 +4,20 @@
 * [CSS Reference](http://www.w3schools.com/cssref/)
 
 ### Transform
+CSS3 transforms allow you to translate, rotate, scale, and skew elements. A transformation is an effect that lets an element change shape, size and position - CSS3 supports 2D and 3D transformations.
+
+
 * [CSS3 transform Property](http://www.w3schools.com/cssref/css3_pr_transform.asp)
 * [CSS Transform Generator](https://css3gen.com/css-transform/)
 
 ### Transition
+CSS3 transitions allows you to change property values smoothly (from one value to another), over a given duration.
+To create a transition effect, you must specify two things:
+
+* the CSS property you want to add an effect to
+* the duration of the effect
+
+### Resources
 * [CSS3 transition Property](http://www.w3schools.com/cssref/css3_pr_transition.asp)
 * [CSS Transition Generator](https://css3gen.com/css-transition/#csstransition)
 
