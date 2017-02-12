@@ -6,6 +6,12 @@
 ### Transform
 CSS3 transforms allow you to translate, rotate, scale, and skew elements. A transformation is an effect that lets an element change shape, size and position - CSS3 supports 2D and 3D transformations.
 
+You will learn about the following transformation methods:
+
+* translate()
+* scale()
+* rotate()
+* skew()
 
 * [CSS3 transform Property](http://www.w3schools.com/cssref/css3_pr_transform.asp)
 * [CSS Transform Generator](https://css3gen.com/css-transform/)
