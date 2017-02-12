@@ -119,12 +119,32 @@ CSS3 animations allows animation of most HTML elements without using JavaScript 
 
 An animation lets an element gradually change from one style to another - You can change as many CSS properties you want, as many times you want.
 
+### Keyframes
+
 To use CSS3 animation, you must first specify some keyframes for the animation - Keyframes hold what styles the element will have at certain times.
 
-For example:
+When you specify CSS styles inside the `@keyframes` rule, the animation will gradually change from the current style to the new style at certain times.
 
-```css
+For example, to define a keyframes rule for an animation named `bounce` that scales to .8 of an element's original size halfway through the animation:
+
+```scss
+@keyframes bounce {
+
+  0% {
+    transform: scale(1);
+  }
+  
+  50% {
+    transform: scale(.8);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}
 ```
+
+#### Animation
 
 ### Task
 * [Animation and keyframes | Creative coding - CodePen](http://ibm.biz/cc-animation)
