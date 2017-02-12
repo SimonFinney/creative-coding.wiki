@@ -21,7 +21,15 @@ The `rotate()` method rotates an element clockwise or counter-clockwise accordin
 The `skew()` method skews an element along the X and Y-axis by the given angles.
 
 ### Task
-* [Transform](http://ibm.biz/cc-transform)
+* [Transform | Creative coding - CodePen](http://ibm.biz/cc-transform)
+
+1. Fork your own version of the CodePen
+2. When **hovering** over each button, try applying different transformation methods
+3. See if you can apply the following transformation methods:
+  1. The `translate()` method
+  2. The `scale()` method
+  3. The `rotate()` method
+  4. The `skew()` method
 
 ### Resources
 * [CSS3 2D Transforms](http://www.w3schools.com/css/css3_2dtransforms.asp)
@@ -36,7 +44,7 @@ To create a transition effect, you must specify two things:
 * the duration of the effect
 
 ### Task
-* [Transition](http://ibm.biz/cc-transition)
+* [Transition | Creative coding - CodePen](http://ibm.biz/cc-transition)
 
 ### Resources
 * [CSS3 Transitions](http://www.w3schools.com/css/css3_transitions.asp)
@@ -47,7 +55,7 @@ To create a transition effect, you must specify two things:
 ## Animation and keyframes
 
 ### Task
-* [Animation and keyframes](http://ibm.biz/cc-animation)
+* [Animation and keyframes | Creative coding - CodePen](http://ibm.biz/cc-animation)
 
 ### Resources
 * [Animation and keyframes - Examples](http://ibm.biz/cc-animation-example)
