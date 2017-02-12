@@ -25,6 +25,9 @@ The `rotate()` method rotates an element clockwise or counter-clockwise accordin
 #### The `skew()` method
 The `skew()` method skews an element along the X and Y-axis by the given angles.
 
+#### Task
+* [Transform](http://ibm.biz/cc-transform)
+
 #### Resources
 * [CSS3 2D Transforms](http://www.w3schools.com/css/css3_2dtransforms.asp)
 * [CSS3 transform Property](http://www.w3schools.com/cssref/css3_pr_transform.asp)
@@ -37,23 +40,24 @@ To create a transition effect, you must specify two things:
 * the CSS property you want to add an effect to
 * the duration of the effect
 
+#### Task
+* [Transition](http://ibm.biz/cc-transition)
+
 #### Resources
 * [CSS3 Transitions](http://www.w3schools.com/css/css3_transitions.asp)
 * [CSS3 transition Property](http://www.w3schools.com/cssref/css3_pr_transition.asp)
 * [CSS Transition Generator](https://css3gen.com/css-transition/#csstransition)
 
 ### Animation and keyframes
+
+#### Task
+* [Animation and keyframes](http://ibm.biz/cc-animation)
+
+#### Resources
+* [Animation and keyframes - Examples](http://ibm.biz/cc-animation-example)
 * [CSS3 @keyframes Rule](http://www.w3schools.com/cssref/css3_pr_animation-keyframes.asp)
 * [CSS3 animation Property](http://www.w3schools.com/cssref/css3_pr_animation.asp)
 * [CSS3 Keyframes Animation Generator](http://cssanimate.com/)
-
-## CodePen Examples
-3. [Animation and keyframes - Examples](http://ibm.biz/cc-animation-example)
-
-## Tasks
-1. [Transform](http://ibm.biz/cc-transform)
-2. [Transition](http://ibm.biz/cc-transition)
-3. [Animation and keyframes](http://ibm.biz/cc-animation)
 
 ## References
 * [A Comprehensive Guide to CSS 3 Transitions](http://www.onextrapixel.com/2010/11/17/a-comprehensive-guide-to-css-3-transitions/)
