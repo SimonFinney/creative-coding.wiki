@@ -12,8 +12,6 @@ We’ve coded up a simple prototype of a Reminders app, that we’ll be applying
 * [Download files (Github)](https://github.com/SimonFinney/creative-coding)
 * [Codepen] (http://codepen.io/jim1es/pen/ygRyxW?editors=1100)
 
-codepen link /  download link
-
 # Here's what we'll cover
 1. [Attention](https://github.com/SimonFinney/creative-coding/wiki/UI-in-Motion-Task:-Part-1)
 2. [Cause and effect](https://github.com/SimonFinney/creative-coding/wiki/UI-in-Motion-Task:-Part-2)
