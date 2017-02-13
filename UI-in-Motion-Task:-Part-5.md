@@ -1,4 +1,4 @@
-# Lab time
+# Experiment
 
 Now it’s time to experiment with everything we’ve just learned about animating user interfaces. Let's focus on adding and removing .reminder-item {} elements for this task.
 
