@@ -47,7 +47,7 @@ We can use an animation to load in the button and draw the user’s attention.
     transform: scale(0);
   }
   30% {
-    transform: scale(0);
+    transform: scale(1.2);
   }
   to {
     transform: scale(1);
