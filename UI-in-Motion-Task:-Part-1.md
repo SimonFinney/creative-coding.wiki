@@ -42,7 +42,7 @@ We can use an animation to load in the button and draw the user’s attention.
 **First I create my keyframes**
 
 ```css
-@-webkit-keyframes bounce-in {
+@keyframes bounce-in {
   from {
     transform: scale(0);
   }
