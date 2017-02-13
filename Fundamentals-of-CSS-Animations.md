@@ -59,9 +59,8 @@ For example, to skew an element 22.5 degrees along the X-axis:
 ```
 
 ### Task
-* [Transform | Creative coding - CodePen](http://ibm.biz/cc-transform)
 
-1. Fork your own version of the CodePen
+1. Fork the CodePen at [ibm.biz/cc-transform](http://ibm.biz/cc-transform)
 2. When **hovering** over each button, try applying different transformation methods
 3. See if you can apply the following transformation methods:
   1. The `translate()` method
@@ -99,16 +98,14 @@ For example, to apply a 1 second ease transition to the opacity of an element th
 ```
 
 ### Task
-* [Transition | Creative coding - CodePen](http://ibm.biz/cc-transition)
-
-1. Fork your own version of the CodePen
+1. Fork the CodePen at [ibm.biz/cc-transition](http://ibm.biz/cc-transition)
 2. When **hovering** over each button, try applying different transitions
 3. See if you can apply transitions to the following transformation methods:
   1. The `translate()` method
   2. The `scale()` method
   3. The `rotate()` method
   4. The `skew()` method
-4. Experiment with transitioning other CSS properties too - [CSS Reference](http://www.w3schools.com/cssref/)
+4. Experiment with transitioning other CSS properties - [CSS Reference](http://www.w3schools.com/cssref/)
 
 ### Resources
 * [CSS3 Transitions](http://www.w3schools.com/css/css3_transitions.asp)
@@ -161,14 +158,13 @@ For example, to apply the `bounce` animation to an element for 1 second continuo
 ```
 
 ### Task
-* [Animation and keyframes | Creative coding - CodePen](http://ibm.biz/cc-animation)
-
-1. Fork your own version of the CodePen
-2. Using the `@keyframes template` rule, see if you can create keyframes and apply animations for the following:
-  1. A bounce animation
-  2. A shake animation
-  3. A swing animation
+1. Fork the CodePen at [ibm.biz/cc-animation](http://ibm.biz/cc-animation)
+2. Copying the `@keyframes template` rule, see if you can create keyframes and apply animations for the following:
+  1. A `bounce` animation
+  2. A `shake` animation
+  3. A `swing` animation
 3. Feel free to sketch out your ideas beforehand
+4. Experiment with animating other properties - [CSS Reference](http://www.w3schools.com/cssref/)
 
 ### Resources
 * [CSS3 Animations](http://www.w3schools.com/css/css3_animations.asp)
