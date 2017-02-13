@@ -1,5 +1,7 @@
 # Guide the user
 
+> Animation can be used to guide the user to the next available action
+
 We’ve now shown and hidden the sidebar with some nice keyframe animations, great!
 
 We can guide the user by hinting to them the potential results of their actions.
