@@ -18,5 +18,3 @@ We’ve coded up a simple prototype of a Reminders app, that we’ll be applying
 3. [Guiding the user](https://github.com/SimonFinney/creative-coding/wiki/UI-in-Motion-Task:-Part-3)
 4. [Creating Feedback](https://github.com/SimonFinney/creative-coding/wiki/UI-in-Motion-Task:-Part-4)
 5. [Experiment](https://github.com/SimonFinney/creative-coding/wiki/UI-in-Motion-Task:-Part-5)
-
-![Reminders app](http://i.imgur.com/7eAWXac.jpg)
