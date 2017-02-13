@@ -1,6 +1,6 @@
-# Guide the user
+# Feedback
 
-> Animation can be used to set up and direct users to the next available action.
+> Creating feedback through animation illustrates to users that something is currently happening or has happened.
 
 We now have a fully functional slide out menu, using CSS animations.
 
