@@ -20,7 +20,7 @@ One way we could do this is through animation. I'm going to create an animation 
 I can create a keyframe animation using transforms to create a shaking effect, like this:
 
 ```css
-@keyframes shake {
+@keyframes login-animation {
 
   from {
     transform: translate3d(0, 0, 0);
@@ -52,7 +52,7 @@ Then I use this animation in my selector:
 
 ```css
 .login.invalid {
-  animation: shake .5s;
+  animation: login-animation .5s;
 }
 ```
 
