@@ -69,7 +69,7 @@ For example, to skew an element 22.5 degrees along the X-axis:
   4. The `skew()` method
 
 ### Resources
-* [CSS3 2D Transforms](http://www.w3schools.com/css/css3_2dtransforms.asp)
+* [CSS3 2D Transforms](http://ibm.biz/cc-2d-transforms)
 * [CSS3 transform Property](http://www.w3schools.com/cssref/css3_pr_transform.asp)
 * [CSS Transform Generator](https://css3gen.com/css-transform/)
 
