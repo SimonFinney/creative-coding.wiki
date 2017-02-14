@@ -109,7 +109,7 @@ For example, to apply a 1 second ease transition to the opacity of an element th
 
 ### Resources
 * [CSS3 Transitions](http://www.w3schools.com/css/css3_transitions.asp)
-* [CSS3 transition Property](http://www.w3schools.com/cssref/css3_pr_transition.asp)
+* [CSS3 transition Property](http://ibm.biz/cc-transition-property)
 * [CSS Reference](http://ibm.biz/cc-css-reference)
 * [CSS Transition Generator](https://css3gen.com/css-transition/#csstransition)
 
@@ -168,7 +168,7 @@ For example, to apply the `bounce` animation to an element for 1 second continuo
 
 ### Resources
 * [CSS3 Animations](http://www.w3schools.com/css/css3_animations.asp)
-* [CSS3 @keyframes Rule](http://www.w3schools.com/cssref/css3_pr_animation-keyframes.asp)
+* [CSS3 @keyframes Rule](http://ibm.biz/cc-keyframes-rule)
 * [CSS3 animation Property](http://www.w3schools.com/cssref/css3_pr_animation.asp)
 * [Animation and keyframes - Examples | Creative coding - CodePen](http://ibm.biz/cc-animation-example)
 * [CSS3 Keyframes Animation Generator](http://cssanimate.com/)
