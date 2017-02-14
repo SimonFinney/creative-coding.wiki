@@ -59,7 +59,7 @@ Let’s create a hover transition that indicates to the user that the sidebar wi
 
 ```css
 /** Sidebar hover hint  **/
-.sidebar.hide:hover {
+.sidebar:not(.show):hover {
   transform: translateX(-290px);
 }
 ```
