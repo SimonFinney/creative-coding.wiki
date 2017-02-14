@@ -24,36 +24,13 @@ We can use these classes to activate different CSS animations based on whether a
 
 First, sketch out your animation trajectory.
 
-In order to achieve this - we’ll apply animations to the two classes:
+In order to achieve this - we’ll apply transitions to the two classes:
 ‘.sidebar.show’ and ‘.sidebar.hide’ 
 
-**Let's create a keyframe animation, so that when the sidebar hides, we’ll make it transform on the X axis, the negative value of the sidebar's width (300px):**
-
-```css
-@keyframes slide-out {
-  from {
-    transform: translateX(0px);
-  }
-  to {
-    transform: translateX(-300px);
-  }
-}
-
-.sidebar.hide {
-  animation: slide-out 1s;
-}
-```
-
-You may notice that once the transition completes, the sidebar jumps back to its original placement. 
-
-### Remember:
-*Animations help us to animate between these values, but ultimately they do not set them. We need to think about a start and end position for the sidebar, and explicitly define them in our .sidebar {} classes, as well as in our keyframes.*
-
-So in our case, we need to set a value in .sidebar.hide {} as our final position of the sidebar, after the hide animation has completed.
+**Let's set transform values, so that when the sidebar hides, we’ll make it transform on the X axis, the negative value of the sidebar's width (300px):**
 
 ```css
 .sidebar.hide {
-  animation: slide-out 1s;
   transform: translateX(-300px);
 }
 ```
@@ -61,26 +38,24 @@ So in our case, we need to set a value in .sidebar.hide {} as our final position
 We also want to have the sidebar hidden as default, so let's apply a transform to the .sidebar {} selector:
 
 ```css
-.sidebar{
+.sidebar {
   transform: translateX(-300px);
 }
 ```
 
-Now we can do the same animation for showing the sidebar, except in reverse (animating from translateX(-300px) to translateX(0px)):
+Now we can do the same transform for showing the sidebar, except in reverse (animating from translateX(-300px) to translateX(0px)):
 
 ```css
-
-@keyframes slide-in {
-  from {
-    transform: translateX(-300px);
-  }
-  to {
-    transform: translateX(0px);
-  }
-}
-
 .sidebar.show {
-  animation: slide-in 1s;
+  transform: translateX(0px);
+}
+```
+
+The sidebar's toggling as we'd expect it, but without the nice transitions. Let's add a transition to the .sidebar {} selector so that it always transitions transforms:
+
+```css
+.sidebar.show {
+  transition: transform 1s;
   transform: translateX(0px);
 }
 ```
