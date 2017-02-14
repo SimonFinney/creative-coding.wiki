@@ -42,7 +42,7 @@ We can use an animation to load in the button and draw the user’s attention.
 **First I create my keyframes**
 
 ```css
-@keyframes bounce-in {
+@keyframes button-animation {
   from {
     transform: scale(0);
   }
@@ -59,6 +59,6 @@ We can use an animation to load in the button and draw the user’s attention.
 
 ```css
 button.add-reminder {
-  animation: bounce-in 1s;
+  animation: button-animation 1s;
 }
 ```
