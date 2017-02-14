@@ -44,7 +44,7 @@ Now we can do the same transform for showing the sidebar, except in reverse (ani
 The sidebar's toggling as we'd expect it, but without the nice transitions. Let's add a transition to the .sidebar {} selector so that it always transitions transforms:
 
 ```css
-.sidebar{
+.sidebar {
   transition: transform 1s;
 }
 ```
