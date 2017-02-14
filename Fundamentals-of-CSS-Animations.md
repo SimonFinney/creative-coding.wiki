@@ -169,7 +169,7 @@ For example, to apply the `bounce` animation to an element for 1 second continuo
 ### Resources
 * [CSS3 Animations](http://www.w3schools.com/css/css3_animations.asp)
 * [CSS3 @keyframes Rule](http://ibm.biz/cc-keyframes-rule)
-* [CSS3 animation Property](http://www.w3schools.com/cssref/css3_pr_animation.asp)
+* [CSS3 animation Property](http://ibm.biz/cc-animation-property)
 * [Animation and keyframes - Examples | Creative coding - CodePen](http://ibm.biz/cc-animation-example)
 * [CSS3 Keyframes Animation Generator](http://cssanimate.com/)
 
