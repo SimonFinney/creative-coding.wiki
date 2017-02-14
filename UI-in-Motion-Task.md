@@ -9,8 +9,8 @@ You've also seen some examples of animation in user interfaces and when and wher
 We’ve coded up a simple prototype of a Reminders app, that we’ll be applying some of these animations concepts to.
 
 ## Download links:
-* [Download files (Github)](https://github.com/SimonFinney/creative-coding)
 * [Codepen] (http://codepen.io/jim1es/pen/ygRyxW?editors=1100)
+* [Download files (Github)](https://github.com/SimonFinney/creative-coding)
 
 ## Here's what we'll cover
 1. [Attention](https://github.com/SimonFinney/creative-coding/wiki/UI-in-Motion-Task:-Part-1)
