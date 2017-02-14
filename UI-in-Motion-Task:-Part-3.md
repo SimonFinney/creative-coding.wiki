@@ -14,7 +14,7 @@ To achieve this, let’s use transforms to modify the hamburger shape. Before we
 
 ![morph](https://s3.amazonaws.com/media-p.slid.es/uploads/565712/images/3122193/Untitled-1.svg)
 
-We can see that simply transforming and rotating the top and bottom lines doesn't result in a perfect 'X', as they're not on the correct trajectory. 
+Simply transforming and rotating the top and bottom lines doesn't result in a perfect 'X', as they're not on the correct trajectory. 
 
 There are several tricks and techniques that we can use to create a perfect 'X' but for this task, let's:
 * Vertically align all three lines in the centre.
