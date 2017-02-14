@@ -33,14 +33,6 @@ In order to achieve this - we’ll apply transitions to the two classes:
 }
 ```
 
-We also want to have the sidebar hidden as default, so let's apply a transform to the .sidebar {} selector:
-
-```css
-.sidebar {
-  transform: translateX(-300px);
-}
-```
-
 Now we can do the same transform for showing the sidebar, except in reverse (animating from translateX(-300px) to translateX(0px)):
 
 ```css
@@ -54,7 +46,6 @@ The sidebar's toggling as we'd expect it, but without the nice transitions. Let'
 ```css
 .sidebar.show {
   transition: transform 1s;
-  transform: translateX(0px);
 }
 ```
 
