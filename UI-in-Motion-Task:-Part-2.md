@@ -4,7 +4,7 @@
 
 As we learned earlier can use animation to illustrate cause and effect, so we’re going to focus on conveying cause and effect in this exercise.
 
-Many of the elements on this Todo prototype will be given the classes .show {} or .hide {}, by clicking on different elements.
+Some elements on this page will be given the classes .show {} or .hide {}, by clicking on different buttons.
 
 ```css
 div.show {}
