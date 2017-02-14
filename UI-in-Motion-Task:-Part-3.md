@@ -12,7 +12,7 @@ Animations can be used to direct users to the next available action. How can we 
 
 To achieve this, let’s use transforms to modify the hamburger shape. Before we jump into code, let’s think about the trajectory of our shapes
 
-image
+![morph](https://s3.amazonaws.com/media-p.slid.es/uploads/565712/images/3122193/Untitled-1.svg)
 
 We can see that simply transforming and rotating the top and bottom lines doesn't result in a perfect 'X', as they're not on the correct trajectory. 
 
