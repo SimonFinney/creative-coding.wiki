@@ -22,8 +22,6 @@ We’ve taken care of the javascript side of this - what we want you to do is cr
 
 We can use these classes to activate different CSS animations based on whether an element is shown. For example, if I want my sidebar menu to slide in from the left, I can use the .show class along with the .sidebar.
 
-First, sketch out your animation trajectory.
-
 In order to achieve this - we’ll apply transitions to the two classes:
 ‘.sidebar.show’ and ‘.sidebar.hide’ 
 
