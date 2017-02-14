@@ -16,12 +16,16 @@ Here's a basic example of what you can do, to get you started:
 ```css
 /** Article animations **/
 .reminder-item {
-  transition: transform 1s;
+  transition: transform 1s, opacity 1s;
   transform: scale(0);
 }
 
 .reminder-item.show {
   transform: scale(1);
+}
+
+.reminder-item.hide {
+  opacity: 0
 }
 
 ```
