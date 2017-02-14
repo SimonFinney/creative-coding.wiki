@@ -175,6 +175,6 @@ For example, to apply the `bounce` animation to an element for 1 second continuo
 
 ## References
 * [Easing Functions Cheat Sheet](http://easings.net/)
-* [A Comprehensive Guide to CSS 3 Transitions](http://www.onextrapixel.com/2010/11/17/a-comprehensive-guide-to-css-3-transitions/)
+* [A Comprehensive Guide to CSS 3 Transitions](http://ibm.biz/cc-transitions-guide)
 * [CSS Triggers](https://csstriggers.com/)
 * [High Performance Animations](https://www.html5rocks.com/en/tutorials/speed/high-performance-animations/)
