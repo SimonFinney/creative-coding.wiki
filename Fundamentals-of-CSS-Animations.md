@@ -105,12 +105,12 @@ For example, to apply a 1 second ease transition to the opacity of an element th
   2. The `scale()` method
   3. The `rotate()` method
   4. The `skew()` method
-4. Experiment with transitioning other CSS properties - [CSS Reference](http://www.w3schools.com/cssref/)
+4. Experiment with transitioning other CSS properties - [CSS Reference](http://ibm.biz/cc-css-reference)
 
 ### Resources
 * [CSS3 Transitions](http://www.w3schools.com/css/css3_transitions.asp)
 * [CSS3 transition Property](http://www.w3schools.com/cssref/css3_pr_transition.asp)
-* [CSS Reference](http://www.w3schools.com/cssref/)
+* [CSS Reference](http://ibm.biz/cc-css-reference)
 * [CSS Transition Generator](https://css3gen.com/css-transition/#csstransition)
 
 ## Animation and keyframes
@@ -164,7 +164,7 @@ For example, to apply the `bounce` animation to an element for 1 second continuo
   2. A `shake` animation
   3. A `swing` animation
 3. Feel free to sketch out your ideas beforehand
-4. Experiment with animating other properties - [CSS Reference](http://www.w3schools.com/cssref/)
+4. Experiment with animating other properties - [CSS Reference](http://ibm.biz/cc-css-reference)
 
 ### Resources
 * [CSS3 Animations](http://www.w3schools.com/css/css3_animations.asp)
